@@ -13,6 +13,10 @@
 Shaoqin Zhang, Shuyan Jiang, Chunye Wang, Chao Han. "Comparison of ultrasonic shear wave elastography, AngioPLUS planewave ultrasensitive imaging, and optimized high-resolution magnetic resonance imaging in evaluating carotid plaque stability". *PeerJ* 11:e16150 (2023).
 DOI: [10.7717/peerj.16150](https://doi.org/10.7717/peerj.16150) · Europe PMC: [PMC10541810](https://europepmc.org/article/PMC/PMC10541810)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The article's only supplementary file, `peerj-11-16150-s001.xlsx`, is listed as "Supplemental Information 1 Raw Data". The Data Availability statement says: "The raw data are available in the Supplementary File". It has two sheets, `Vulnerable` (62 patients) and `Stable` (38 patients), one row per patient, with 15 columns: Num, Gender, Age, BMI, five history columns, Plaque thickness (mm), IMT (mm), three further ultrasound features and the degree of carotid stenosis. `PMC10541810-carotid-plaque.csv` is a transcription of both sheets with the paper's column names (one extra `Sheet` column).
@@ -169,7 +173,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This work was supported by the Project of Yantai Science and Technology Bureau (No. 2022YD063) and the Shandong Province Traditional Chinese Medicine Technology Development Plan Project (No. 2019-0686). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
